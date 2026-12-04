@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>City__c</fullName>
+    <formula>TEXT(Property__r.City__c)</formula>
+    <formulaTreatBlanksAs>BlankAsBlank</formulaTreatBlanksAs>
+    <inlineHelpText>City of the parent property, shown for search and reports.</inlineHelpText>
+    <label>City</label>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+</CustomField>

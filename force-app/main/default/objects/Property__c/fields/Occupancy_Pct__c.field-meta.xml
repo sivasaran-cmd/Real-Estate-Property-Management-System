@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Occupancy_Pct__c</fullName>
+    <formula>IF(Total_Units__c = 0, 0, Occupied_Units__c / Total_Units__c)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Occupied units divided by total units. Shows 0% when the building has no units yet.</inlineHelpText>
+    <label>Occupancy %</label>
+    <precision>5</precision>
+    <scale>1</scale>
+    <trackTrending>false</trackTrending>
+    <type>Percent</type>
+</CustomField>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Arrears__c</fullName>
+    <inlineHelpText>Sum of unpaid balances on this lease's rent invoices.</inlineHelpText>
+    <label>Total Arrears</label>
+    <summarizedField>Rent_Invoice__c.Balance__c</summarizedField>
+    <summaryFilterItems>
+        <field>Rent_Invoice__c.Paid__c</field>
+        <operation>equals</operation>
+        <value>false</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Rent_Invoice__c.Lease__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

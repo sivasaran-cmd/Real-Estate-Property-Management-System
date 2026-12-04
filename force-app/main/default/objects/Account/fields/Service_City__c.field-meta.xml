@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_City__c</fullName>
+    <label>Service City</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Chennai</fullName>
+                <default>false</default>
+                <label>Chennai</label>
+            </value>
+            <value>
+                <fullName>Coimbatore</fullName>
+                <default>false</default>
+                <label>Coimbatore</label>
+            </value>
+            <value>
+                <fullName>Bengaluru</fullName>
+                <default>false</default>
+                <label>Bengaluru</label>
+            </value>
+            <value>
+                <fullName>Mysuru</fullName>
+                <default>false</default>
+                <label>Mysuru</label>
+            </value>
+            <value>
+                <fullName>Hyderabad</fullName>
+                <default>false</default>
+                <label>Hyderabad</label>
+            </value>
+            <value>
+                <fullName>Warangal</fullName>
+                <default>false</default>
+                <label>Warangal</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
