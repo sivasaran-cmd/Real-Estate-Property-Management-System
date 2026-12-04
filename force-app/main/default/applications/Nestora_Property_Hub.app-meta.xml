@@ -13,6 +13,7 @@
     <label>Nestora Property Hub</label>
     <navType>Standard</navType>
     <tabs>standard-home</tabs>
+    <tabs>Leasing_Console</tabs>
     <tabs>Property__c</tabs>
     <tabs>Unit__c</tabs>
     <tabs>Lease__c</tabs>

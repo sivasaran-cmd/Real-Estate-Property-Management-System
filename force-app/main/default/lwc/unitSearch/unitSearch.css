@@ -1,0 +1,36 @@
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+}
+
+@media (min-width: 48em) {
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 64em) {
+    .card-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.unit-card {
+    background: var(--slds-g-color-neutral-base-100, #fff);
+    border-radius: 0.5rem;
+}
+
+.rent {
+    font-weight: 700;
+    color: var(--slds-g-color-brand-base-50, #0b5cab);
+}
+
+.spinner-holder {
+    position: relative;
+    min-height: 6rem;
+}
+
+.flow-panel {
+    background: var(--slds-g-color-neutral-base-95, #f3f3f3);
+}

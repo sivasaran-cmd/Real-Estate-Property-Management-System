@@ -1,0 +1,78 @@
+<template>
+    <lightning-card title={cardTitle} icon-name="custom:custom24">
+        <lightning-button slot="actions" label="Reset" onclick={handleReset}></lightning-button>
+
+        <div class="slds-p-horizontal_medium">
+            <div class="filters slds-grid slds-wrap slds-gutters_small">
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-4">
+                    <lightning-combobox label="City" value={city} options={cityOptions} onchange={handleCity}></lightning-combobox>
+                </div>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-4">
+                    <lightning-combobox label="Unit type" value={unitType} options={typeOptions} onchange={handleType}></lightning-combobox>
+                </div>
+                <div class="slds-col slds-size_1-of-2 slds-medium-size_1-of-4">
+                    <lightning-slider label="Minimum rent" min="0" max="100000" step="1000" value={minRent} onchange={handleMinRent}></lightning-slider>
+                </div>
+                <div class="slds-col slds-size_1-of-2 slds-medium-size_1-of-4">
+                    <lightning-slider label="Maximum rent" min="0" max="100000" step="1000" value={maxRent} onchange={handleMaxRent}></lightning-slider>
+                </div>
+            </div>
+            <p class="slds-text-body_small slds-text-color_weak slds-m-vertical_x-small">Monthly rent {rentRangeLabel}</p>
+
+            <template lwc:if={selectedUnit}>
+                <section class="flow-panel slds-box slds-m-bottom_medium">
+                    <div class="slds-grid slds-grid_align-spread slds-m-bottom_small">
+                        <h3 class="slds-text-heading_small">New lease for {selectedUnit.Unit_Code__c}</h3>
+                        <lightning-button-icon icon-name="utility:close" alternative-text="Close" onclick={handleCloseFlow}></lightning-button-icon>
+                    </div>
+                    <lightning-flow flow-api-name="New_Lease" flow-input-variables={flowInputs} onstatuschange={handleFlowStatus}></lightning-flow>
+                </section>
+            </template>
+
+            <template lwc:if={isLoading}>
+                <div class="spinner-holder">
+                    <lightning-spinner alternative-text="Loading units" size="medium"></lightning-spinner>
+                </div>
+            </template>
+
+            <template lwc:if={error}>
+                <div class="slds-notify slds-notify_alert slds-alert_error" role="alert">
+                    <lightning-icon icon-name="utility:error" size="x-small" variant="inverse" class="slds-m-right_x-small"></lightning-icon>
+                    <h2>{error}</h2>
+                </div>
+            </template>
+
+            <template lwc:if={isEmpty}>
+                <div class="empty slds-text-align_center slds-p-around_large">
+                    <lightning-icon icon-name="utility:search" size="small"></lightning-icon>
+                    <p class="slds-m-top_small">No vacant units match these filters.</p>
+                </div>
+            </template>
+
+            <template lwc:if={hasUnits}>
+                <p class="slds-text-title slds-m-bottom_small">{resultLabel}</p>
+                <div class="card-grid">
+                    <template for:each={units} for:item="unit">
+                        <article key={unit.Id} class="unit-card slds-box slds-box_x-small">
+                            <div class="slds-grid slds-grid_align-spread">
+                                <span class="slds-text-title_bold">{unit.Unit_Code__c}</span>
+                                <span class="rent">{unit.rentLabel}</span>
+                            </div>
+                            <p class="slds-truncate" title={unit.propertyName}>{unit.propertyName}</p>
+                            <p class="slds-text-body_small slds-text-color_weak">{unit.cityName}</p>
+                            <p class="slds-text-body_small slds-m-vertical_x-small">{unit.details}</p>
+                            <lightning-button
+                                label="Start Lease"
+                                variant="brand"
+                                data-id={unit.Id}
+                                disabled={unit.isBusy}
+                                onclick={handleStartLease}
+                                class="slds-m-top_x-small"
+                            ></lightning-button>
+                        </article>
+                    </template>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

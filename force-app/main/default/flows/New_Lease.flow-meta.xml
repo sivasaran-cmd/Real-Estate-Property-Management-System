@@ -327,7 +327,7 @@
         <allowPause>false</allowPause>
         <fields>
             <name>Done_Message</name>
-            <fieldText>&lt;p&gt;&lt;strong&gt;Draft lease created for {!Get_Unit.Name}.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;First month rent ({!Calculate_First_Month_Rent.daysCharged} days): Rs {!Calculate_First_Month_Rent.firstMonthRent}&lt;/p&gt;&lt;p&gt;Submit it for approval if you offered a concession, otherwise set the Status to Active.&lt;/p&gt;</fieldText>
+            <fieldText>&lt;p&gt;&lt;strong&gt;Draft lease created for {!Get_Unit.Unit_Code__c}.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;First month rent ({!Calculate_First_Month_Rent.daysCharged} days): Rs {!Calculate_First_Month_Rent.firstMonthRent}&lt;/p&gt;&lt;p&gt;Submit it for approval if you offered a concession, otherwise set the Status to Active.&lt;/p&gt;</fieldText>
             <fieldType>DisplayText</fieldType>
         </fields>
         <showFooter>true</showFooter>
@@ -362,7 +362,7 @@
         </connector>
         <fields>
             <name>Unit_Header</name>
-            <fieldText>&lt;p&gt;&lt;strong&gt;New lease for {!Get_Unit.Name}&lt;/strong&gt; (listed rent Rs {!Get_Unit.Monthly_Rent__c})&lt;/p&gt;</fieldText>
+            <fieldText>&lt;p&gt;&lt;strong&gt;New lease for {!Get_Unit.Unit_Code__c}&lt;/strong&gt; (listed rent Rs {!Get_Unit.Monthly_Rent__c})&lt;/p&gt;</fieldText>
             <fieldType>DisplayText</fieldType>
         </fields>
         <fields>
