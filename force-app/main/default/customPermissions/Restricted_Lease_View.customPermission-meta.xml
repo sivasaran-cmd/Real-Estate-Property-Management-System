@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomPermission xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Users with this permission see only Draft and Active leases (restriction rule).</description>
+    <isLicensed>false</isLicensed>
+    <label>Restricted Lease View</label>
+</CustomPermission>

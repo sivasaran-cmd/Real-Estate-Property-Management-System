@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingOwnerRules>
+        <fullName>Chennai_Leasing_Queue_Leases</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>Leases waiting in the Chennai Leasing queue are shared with the Chennai team.</description>
+        <label>Chennai Leasing Queue Leases</label>
+        <sharedTo>
+            <roleAndSubordinatesInternal>Property_Manager_Chennai</roleAndSubordinatesInternal>
+        </sharedTo>
+        <sharedFrom>
+            <queue>Chennai_Leasing</queue>
+        </sharedFrom>
+    </sharingOwnerRules>
+    <sharingOwnerRules>
+        <fullName>Bengaluru_Leasing_Queue_Leases</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>Leases waiting in the Bengaluru Leasing queue are shared with the Bengaluru team.</description>
+        <label>Bengaluru Leasing Queue Leases</label>
+        <sharedTo>
+            <roleAndSubordinatesInternal>Property_Manager_Bengaluru</roleAndSubordinatesInternal>
+        </sharedTo>
+        <sharedFrom>
+            <queue>Bengaluru_Leasing</queue>
+        </sharedFrom>
+    </sharingOwnerRules>
+    <sharingOwnerRules>
+        <fullName>Hyderabad_Leasing_Queue_Leases</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>Leases waiting in the Hyderabad Leasing queue are shared with the Hyderabad team.</description>
+        <label>Hyderabad Leasing Queue Leases</label>
+        <sharedTo>
+            <roleAndSubordinatesInternal>Property_Manager_Hyderabad</roleAndSubordinatesInternal>
+        </sharedTo>
+        <sharedFrom>
+            <queue>Hyderabad_Leasing</queue>
+        </sharedFrom>
+    </sharingOwnerRules>
+</SharingRules>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Role xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseAccessLevel>Edit</caseAccessLevel>
+    <contactAccessLevel>Edit</contactAccessLevel>
+    <mayForecastManagerShare>false</mayForecastManagerShare>
+    <name>Maintenance Coordinator - Chennai</name>
+    <opportunityAccessLevel>Edit</opportunityAccessLevel>
+    <parentRole>Property_Manager_Chennai</parentRole>
+</Role>

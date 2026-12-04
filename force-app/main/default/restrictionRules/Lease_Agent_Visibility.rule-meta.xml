@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RestrictionRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <description>Leasing agents see only Draft and Active leases.</description>
+    <enforcementType>Restrict</enforcementType>
+    <masterLabel>Lease Agent Visibility</masterLabel>
+    <recordFilter>Agent_Visible__c = true</recordFilter>
+    <targetEntity>Lease__c</targetEntity>
+    <userCriteria>$Permission.Restricted_Lease_View = true</userCriteria>
+    <version>1</version>
+</RestrictionRule>

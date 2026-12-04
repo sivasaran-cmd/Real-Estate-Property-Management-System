@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Agent_Visible__c</fullName>
+    <defaultValue>true</defaultValue>
+    <description>Set by the Lease_Before_Save_Agent_Visibility flow: true when Status is Draft or Active. Used by the Lease Agent Visibility restriction rule.</description>
+    <inlineHelpText>Checked automatically when the lease is Draft or Active. Leasing agents only see these leases.</inlineHelpText>
+    <label>Agent Visible</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingCriteriaRules>
+        <fullName>Chennai_Region_Properties</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>Properties in Chennai and Coimbatore go to the Chennai property manager and their team.</description>
+        <label>Chennai Region Properties</label>
+        <sharedTo>
+            <roleAndSubordinatesInternal>Property_Manager_Chennai</roleAndSubordinatesInternal>
+        </sharedTo>
+        <criteriaItems>
+            <field>City__c</field>
+            <operation>equals</operation>
+            <value>Chennai,Coimbatore</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Bengaluru_Region_Properties</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>Properties in Bengaluru and Mysuru go to the Bengaluru property manager and their team.</description>
+        <label>Bengaluru Region Properties</label>
+        <sharedTo>
+            <roleAndSubordinatesInternal>Property_Manager_Bengaluru</roleAndSubordinatesInternal>
+        </sharedTo>
+        <criteriaItems>
+            <field>City__c</field>
+            <operation>equals</operation>
+            <value>Bengaluru,Mysuru</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Hyderabad_Region_Properties</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>Properties in Hyderabad and Warangal go to the Hyderabad property manager and their team.</description>
+        <label>Hyderabad Region Properties</label>
+        <sharedTo>
+            <roleAndSubordinatesInternal>Property_Manager_Hyderabad</roleAndSubordinatesInternal>
+        </sharedTo>
+        <criteriaItems>
+            <field>City__c</field>
+            <operation>equals</operation>
+            <value>Hyderabad,Warangal</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+</SharingRules>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Regional Manager - South: Property Manager access plus high-value approvals.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Regional Manager</label>
+    <permissionSets>Approve_High_Value</permissionSets>
+    <permissionSets>Property_Manager</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>
