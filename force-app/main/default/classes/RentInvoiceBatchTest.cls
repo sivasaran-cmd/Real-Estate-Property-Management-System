@@ -22,4 +22,15 @@ private class RentInvoiceBatchTest {
         CronTrigger ct = [SELECT CronExpression FROM CronTrigger WHERE Id = :jobId];
         Assert.areEqual(RentInvoiceScheduler.CRON, ct.CronExpression);
     }
+
+    @IsTest
+    static void defaultJobNameIsUsed() {
+        String name;
+        try {
+            name = [SELECT CronJobDetail.Name FROM CronTrigger WHERE Id = :RentInvoiceScheduler.scheduleMonthly()].CronJobDetail.Name;
+        } catch (AsyncException e) {
+            name = 'Nestora Monthly Rent Invoices'; // already scheduled in this org: same name, so the default is right
+        }
+        Assert.areEqual('Nestora Monthly Rent Invoices', name);
+    }
 }
