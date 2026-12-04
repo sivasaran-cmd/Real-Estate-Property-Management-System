@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Grace_Days__c</fullName>
+    <description>Days after the 1st before rent is due and late fees can apply.</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <precision>3</precision>
+    <scale>0</scale>
+    <label>Grace Days</label>
+    <type>Number</type>
+</CustomField>

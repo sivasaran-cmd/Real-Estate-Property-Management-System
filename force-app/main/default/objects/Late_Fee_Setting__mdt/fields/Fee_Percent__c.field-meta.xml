@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fee_Percent__c</fullName>
+    <description>Late fee as a percent of the overdue balance.</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <precision>5</precision>
+    <scale>2</scale>
+    <label>Fee Percent</label>
+    <type>Number</type>
+</CustomField>

@@ -7,6 +7,11 @@
     <description>Full access to all Nestora objects and fields. Assign to the System Administrator.</description>
     <fieldPermissions>
         <editable>true</editable>
+        <field>Rent_Invoice__c.Invoice_Key__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>Flow_Error_Log__c.Error_Message__c</field>
         <readable>true</readable>
     </fieldPermissions>
