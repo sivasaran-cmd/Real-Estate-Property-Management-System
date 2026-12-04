@@ -1,0 +1,26 @@
+Name,Amenity_Type__c,Description__c
+Covered Car Parking,Parking,Covered Car Parking available to residents
+Two-Wheeler Parking,Parking,Two-Wheeler Parking available to residents
+EV Charging,Parking,EV Charging available to residents
+Visitor Parking,Parking,Visitor Parking available to residents
+Gym,Fitness,Gym available to residents
+Yoga Deck,Fitness,Yoga Deck available to residents
+Jogging Track,Fitness,Jogging Track available to residents
+Swimming Pool,Recreation,Swimming Pool available to residents
+Clubhouse,Recreation,Clubhouse available to residents
+Kids Play Area,Recreation,Kids Play Area available to residents
+Indoor Games Room,Recreation,Indoor Games Room available to residents
+Party Hall,Recreation,Party Hall available to residents
+Landscaped Garden,Recreation,Landscaped Garden available to residents
+Power Backup,Utility,Power Backup available to residents
+Lift,Utility,Lift available to residents
+Piped Gas,Utility,Piped Gas available to residents
+Rainwater Harvesting,Utility,Rainwater Harvesting available to residents
+Water Softener,Utility,Water Softener available to residents
+Solar Water Heater,Utility,Solar Water Heater available to residents
+24x7 Security,Security,24x7 Security available to residents
+CCTV,Security,CCTV available to residents
+Intercom,Security,Intercom available to residents
+Gated Community,Security,Gated Community available to residents
+Fire Safety System,Security,Fire Safety System available to residents
+Video Door Phone,Security,Video Door Phone available to residents

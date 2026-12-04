@@ -1,0 +1,361 @@
+Unit_Code__c,Property__c,Unit_Type__c,Floor__c,Area_Sq_Ft__c,Monthly_Rent__c,Furnishing__c,Status__c
+P01-101,a06g800000CMk14AAD,1BHK,1,894,9100.0,Unfurnished,Vacant
+P01-102,a06g800000CMk14AAD,2BHK,1,1154,14900.0,Unfurnished,Occupied
+P01-201,a06g800000CMk14AAD,3BHK,2,1857,25700.0,Unfurnished,Vacant
+P01-202,a06g800000CMk14AAD,Studio,2,512,6400.0,Semi-furnished,Occupied
+P01-301,a06g800000CMk14AAD,4BHK,3,2224,39700.0,Semi-furnished,Occupied
+P01-302,a06g800000CMk14AAD,1BHK,3,871,9100.0,Fully furnished,Occupied
+P01-401,a06g800000CMk14AAD,2BHK,4,1176,17100.0,Fully furnished,Vacant
+P01-402,a06g800000CMk14AAD,3BHK,4,1618,27000.0,Fully furnished,Occupied
+P02-101,a06g800000CMk0eAAD,Office,1,2744,63400.0,Semi-furnished,Occupied
+P02-102,a06g800000CMk0eAAD,Shop,1,576,25200.0,Semi-furnished,Vacant
+P02-201,a06g800000CMk0eAAD,Office,2,1779,69500.0,Semi-furnished,Occupied
+P02-202,a06g800000CMk0eAAD,Shop,2,370,28300.0,Semi-furnished,Occupied
+P02-301,a06g800000CMk0eAAD,Office,3,1130,75800.0,Unfurnished,Occupied
+P02-302,a06g800000CMk0eAAD,Shop,3,328,26100.0,Fully furnished,Occupied
+P02-401,a06g800000CMk0eAAD,Office,4,2155,67800.0,Fully furnished,Occupied
+P02-402,a06g800000CMk0eAAD,Shop,4,465,24000.0,Semi-furnished,Reserved
+P03-101,a06g800000CMk18AAD,3BHK,1,1756,20100.0,Unfurnished,Vacant
+P03-102,a06g800000CMk18AAD,Studio,1,477,5900.0,Semi-furnished,Occupied
+P03-201,a06g800000CMk18AAD,4BHK,2,2499,32600.0,Semi-furnished,Occupied
+P03-202,a06g800000CMk18AAD,1BHK,2,712,7800.0,Semi-furnished,Occupied
+P03-301,a06g800000CMk18AAD,2BHK,3,964,12100.0,Semi-furnished,Occupied
+P03-302,a06g800000CMk18AAD,3BHK,3,1607,20500.0,Fully furnished,Occupied
+P03-401,a06g800000CMk18AAD,Studio,4,412,5500.0,Fully furnished,Occupied
+P03-402,a06g800000CMk18AAD,4BHK,4,2706,37200.0,Fully furnished,Vacant
+P04-101,a06g800000CMk0sAAD,Studio,1,489,5000.0,Unfurnished,Vacant
+P04-102,a06g800000CMk0sAAD,4BHK,1,2366,31200.0,Semi-furnished,Occupied
+P04-201,a06g800000CMk0sAAD,1BHK,2,772,7300.0,Semi-furnished,Occupied
+P04-202,a06g800000CMk0sAAD,2BHK,2,1165,13700.0,Semi-furnished,Vacant
+P04-301,a06g800000CMk0sAAD,3BHK,3,1783,19500.0,Fully furnished,Occupied
+P04-302,a06g800000CMk0sAAD,Studio,3,437,6100.0,Fully furnished,Occupied
+P04-401,a06g800000CMk0sAAD,4BHK,4,2141,37600.0,Unfurnished,Reserved
+P04-402,a06g800000CMk0sAAD,1BHK,4,610,6800.0,Fully furnished,Occupied
+P05-101,a06g800000CMk0pAAD,4BHK,1,2785,53800.0,Unfurnished,Occupied
+P05-102,a06g800000CMk0pAAD,1BHK,1,731,12000.0,Semi-furnished,Occupied
+P05-201,a06g800000CMk0pAAD,2BHK,2,1008,22100.0,Unfurnished,Under Repair
+P05-202,a06g800000CMk0pAAD,3BHK,2,1413,31100.0,Semi-furnished,Occupied
+P05-301,a06g800000CMk0pAAD,Studio,3,476,10700.0,Semi-furnished,Reserved
+P05-302,a06g800000CMk0pAAD,4BHK,3,2706,54800.0,Fully furnished,Vacant
+P05-401,a06g800000CMk0pAAD,1BHK,4,754,12100.0,Fully furnished,Occupied
+P05-402,a06g800000CMk0pAAD,2BHK,4,1239,19500.0,Unfurnished,Occupied
+P06-101,a06g800000CMk10AAD,Office,1,2317,113300.0,Unfurnished,Occupied
+P06-102,a06g800000CMk10AAD,Shop,1,465,43100.0,Semi-furnished,Occupied
+P06-201,a06g800000CMk10AAD,Office,2,2683,128300.0,Fully furnished,Occupied
+P06-202,a06g800000CMk10AAD,Shop,2,517,41300.0,Fully furnished,Occupied
+P06-301,a06g800000CMk10AAD,Office,3,2780,124000.0,Semi-furnished,Occupied
+P06-302,a06g800000CMk10AAD,Shop,3,387,47400.0,Semi-furnished,Vacant
+P06-401,a06g800000CMk10AAD,Office,4,1154,124600.0,Semi-furnished,Vacant
+P06-402,a06g800000CMk10AAD,Shop,4,487,42000.0,Fully furnished,Occupied
+P07-101,a06g800000CMk0aAAD,2BHK,1,964,20900.0,Semi-furnished,Vacant
+P07-102,a06g800000CMk0aAAD,3BHK,1,1508,31800.0,Semi-furnished,Vacant
+P07-201,a06g800000CMk0aAAD,Studio,2,450,9300.0,Fully furnished,Occupied
+P07-202,a06g800000CMk0aAAD,4BHK,2,2187,65700.0,Unfurnished,Vacant
+P07-301,a06g800000CMk0aAAD,1BHK,3,723,12900.0,Fully furnished,Occupied
+P07-302,a06g800000CMk0aAAD,2BHK,3,1179,22600.0,Unfurnished,Occupied
+P07-401,a06g800000CMk0aAAD,3BHK,4,1754,32100.0,Unfurnished,Occupied
+P07-402,a06g800000CMk0aAAD,Studio,4,501,9900.0,Fully furnished,Occupied
+P08-101,a06g800000CMk1AAAT,3BHK,1,1781,40300.0,Fully furnished,Occupied
+P08-102,a06g800000CMk1AAAT,Studio,1,449,12100.0,Semi-furnished,Occupied
+P08-201,a06g800000CMk1AAAT,4BHK,2,2297,63900.0,Semi-furnished,Occupied
+P08-202,a06g800000CMk1AAAT,1BHK,2,694,15500.0,Unfurnished,Occupied
+P08-301,a06g800000CMk1AAAT,2BHK,3,1251,25500.0,Fully furnished,Occupied
+P08-302,a06g800000CMk1AAAT,3BHK,3,1826,45800.0,Unfurnished,Occupied
+P08-401,a06g800000CMk1AAAT,Studio,4,457,11100.0,Unfurnished,Vacant
+P08-402,a06g800000CMk1AAAT,4BHK,4,2146,64100.0,Unfurnished,Occupied
+P09-101,a06g800000CMk0nAAD,Studio,1,412,5800.0,Fully furnished,Vacant
+P09-102,a06g800000CMk0nAAD,4BHK,1,2112,33700.0,Fully furnished,Occupied
+P09-201,a06g800000CMk0nAAD,1BHK,2,774,7300.0,Unfurnished,Under Repair
+P09-202,a06g800000CMk0nAAD,2BHK,2,1194,11600.0,Unfurnished,Vacant
+P09-301,a06g800000CMk0nAAD,3BHK,3,1437,19200.0,Fully furnished,Occupied
+P09-302,a06g800000CMk0nAAD,Studio,3,418,4900.0,Fully furnished,Reserved
+P09-401,a06g800000CMk0nAAD,4BHK,4,2354,30400.0,Unfurnished,Occupied
+P09-402,a06g800000CMk0nAAD,1BHK,4,715,7200.0,Fully furnished,Occupied
+P10-101,a06g800000CMk0tAAD,Office,1,2017,126800.0,Fully furnished,Under Repair
+P10-102,a06g800000CMk0tAAD,Shop,1,567,42700.0,Unfurnished,Occupied
+P10-201,a06g800000CMk0tAAD,Office,2,1651,122100.0,Fully furnished,Occupied
+P10-202,a06g800000CMk0tAAD,Shop,2,330,46600.0,Unfurnished,Occupied
+P10-301,a06g800000CMk0tAAD,Office,3,810,103400.0,Semi-furnished,Occupied
+P10-302,a06g800000CMk0tAAD,Shop,3,399,45900.0,Unfurnished,Occupied
+P10-401,a06g800000CMk0tAAD,Office,4,2659,121100.0,Unfurnished,Vacant
+P10-402,a06g800000CMk0tAAD,Shop,4,570,49500.0,Fully furnished,Vacant
+P11-101,a06g800000CMk0YAAT,1BHK,1,817,15000.0,Unfurnished,Occupied
+P11-102,a06g800000CMk0YAAT,2BHK,1,1086,23400.0,Unfurnished,Occupied
+P11-201,a06g800000CMk0YAAT,3BHK,2,1557,33100.0,Fully furnished,Vacant
+P11-202,a06g800000CMk0YAAT,Studio,2,453,10300.0,Semi-furnished,Occupied
+P11-301,a06g800000CMk0YAAT,4BHK,3,2512,64900.0,Semi-furnished,Occupied
+P11-302,a06g800000CMk0YAAT,1BHK,3,641,13500.0,Fully furnished,Occupied
+P11-401,a06g800000CMk0YAAT,2BHK,4,1115,22200.0,Fully furnished,Occupied
+P11-402,a06g800000CMk0YAAT,3BHK,4,1892,32500.0,Fully furnished,Vacant
+P12-101,a06g800000CMk0qAAD,Office,1,884,98600.0,Fully furnished,Vacant
+P12-102,a06g800000CMk0qAAD,Shop,1,339,38400.0,Semi-furnished,Occupied
+P12-201,a06g800000CMk0qAAD,Office,2,1939,95500.0,Unfurnished,Under Repair
+P12-202,a06g800000CMk0qAAD,Shop,2,501,37100.0,Unfurnished,Occupied
+P12-301,a06g800000CMk0qAAD,Office,3,2115,94700.0,Fully furnished,Occupied
+P12-302,a06g800000CMk0qAAD,Shop,3,460,34600.0,Fully furnished,Occupied
+P12-401,a06g800000CMk0qAAD,Office,4,2440,100700.0,Fully furnished,Occupied
+P12-402,a06g800000CMk0qAAD,Shop,4,379,33900.0,Semi-furnished,Occupied
+P13-101,a06g800000CMk0mAAD,3BHK,1,1842,36700.0,Fully furnished,Vacant
+P13-102,a06g800000CMk0mAAD,Studio,1,518,8500.0,Semi-furnished,Occupied
+P13-201,a06g800000CMk0mAAD,4BHK,2,2470,54700.0,Fully furnished,Vacant
+P13-202,a06g800000CMk0mAAD,1BHK,2,626,13300.0,Unfurnished,Occupied
+P13-301,a06g800000CMk0mAAD,2BHK,3,1097,19600.0,Semi-furnished,Vacant
+P13-302,a06g800000CMk0mAAD,3BHK,3,1414,34300.0,Fully furnished,Occupied
+P13-401,a06g800000CMk0mAAD,Studio,4,420,9100.0,Semi-furnished,Occupied
+P13-402,a06g800000CMk0mAAD,4BHK,4,2195,59900.0,Unfurnished,Under Repair
+P14-101,a06g800000CMk0wAAD,Office,1,2690,111700.0,Unfurnished,Occupied
+P14-102,a06g800000CMk0wAAD,Shop,1,399,36100.0,Fully furnished,Vacant
+P14-201,a06g800000CMk0wAAD,Office,2,2776,99400.0,Semi-furnished,Occupied
+P14-202,a06g800000CMk0wAAD,Shop,2,446,40000.0,Unfurnished,Reserved
+P14-301,a06g800000CMk0wAAD,Office,3,1359,101700.0,Unfurnished,Occupied
+P14-302,a06g800000CMk0wAAD,Shop,3,462,42300.0,Semi-furnished,Reserved
+P14-401,a06g800000CMk0wAAD,Office,4,810,101700.0,Semi-furnished,Vacant
+P14-402,a06g800000CMk0wAAD,Shop,4,546,42700.0,Fully furnished,Occupied
+P15-101,a06g800000CMk1BAAT,4BHK,1,2651,64400.0,Semi-furnished,Occupied
+P15-102,a06g800000CMk1BAAT,1BHK,1,878,15600.0,Semi-furnished,Occupied
+P15-201,a06g800000CMk1BAAT,2BHK,2,1046,24500.0,Fully furnished,Occupied
+P15-202,a06g800000CMk1BAAT,3BHK,2,1838,39800.0,Semi-furnished,Occupied
+P15-301,a06g800000CMk1BAAT,Studio,3,477,12200.0,Semi-furnished,Under Repair
+P15-302,a06g800000CMk1BAAT,4BHK,3,2767,75500.0,Unfurnished,Occupied
+P15-401,a06g800000CMk1BAAT,1BHK,4,857,13600.0,Fully furnished,Occupied
+P15-402,a06g800000CMk1BAAT,2BHK,4,1175,23100.0,Unfurnished,Occupied
+P16-101,a06g800000CMk0WAAT,1BHK,1,673,9700.0,Semi-furnished,Vacant
+P16-102,a06g800000CMk0WAAT,2BHK,1,988,18300.0,Semi-furnished,Vacant
+P16-201,a06g800000CMk0WAAT,3BHK,2,1719,24700.0,Fully furnished,Occupied
+P16-202,a06g800000CMk0WAAT,Studio,2,464,6600.0,Fully furnished,Vacant
+P16-301,a06g800000CMk0WAAT,4BHK,3,2424,43800.0,Fully furnished,Vacant
+P16-302,a06g800000CMk0WAAT,1BHK,3,877,10500.0,Unfurnished,Occupied
+P16-401,a06g800000CMk0WAAT,2BHK,4,1300,15300.0,Semi-furnished,Under Repair
+P16-402,a06g800000CMk0WAAT,3BHK,4,1622,27800.0,Unfurnished,Vacant
+P17-101,a06g800000CMk0zAAD,Shop,1,301,30100.0,Semi-furnished,Occupied
+P17-102,a06g800000CMk0zAAD,Office,1,918,70200.0,Unfurnished,Occupied
+P17-201,a06g800000CMk0zAAD,Shop,2,433,25600.0,Semi-furnished,Occupied
+P17-202,a06g800000CMk0zAAD,Office,2,2487,69200.0,Fully furnished,Vacant
+P17-301,a06g800000CMk0zAAD,Shop,3,339,26500.0,Unfurnished,Occupied
+P17-302,a06g800000CMk0zAAD,Office,3,1786,71700.0,Semi-furnished,Reserved
+P17-401,a06g800000CMk0zAAD,Shop,4,486,26200.0,Fully furnished,Occupied
+P17-402,a06g800000CMk0zAAD,Office,4,838,69400.0,Semi-furnished,Reserved
+P18-101,a06g800000CMk0bAAD,Office,1,1447,57700.0,Unfurnished,Occupied
+P18-102,a06g800000CMk0bAAD,Shop,1,550,20700.0,Semi-furnished,Occupied
+P18-201,a06g800000CMk0bAAD,Office,2,1824,54300.0,Semi-furnished,Vacant
+P18-202,a06g800000CMk0bAAD,Shop,2,446,19900.0,Semi-furnished,Occupied
+P18-301,a06g800000CMk0bAAD,Office,3,2270,53700.0,Fully furnished,Occupied
+P18-302,a06g800000CMk0bAAD,Shop,3,261,22600.0,Fully furnished,Occupied
+P18-401,a06g800000CMk0bAAD,Office,4,1000,48700.0,Fully furnished,Vacant
+P18-402,a06g800000CMk0bAAD,Shop,4,396,23300.0,Unfurnished,Occupied
+P19-101,a06g800000CMk0hAAD,Shop,1,575,38000.0,Unfurnished,Occupied
+P19-102,a06g800000CMk0hAAD,Office,1,1360,105900.0,Fully furnished,Occupied
+P19-201,a06g800000CMk0hAAD,1BHK,2,620,14000.0,Semi-furnished,Vacant
+P19-202,a06g800000CMk0hAAD,2BHK,2,1136,20000.0,Fully furnished,Occupied
+P19-301,a06g800000CMk0hAAD,Shop,3,417,43400.0,Fully furnished,Occupied
+P19-302,a06g800000CMk0hAAD,Office,3,2298,94100.0,Fully furnished,Occupied
+P19-401,a06g800000CMk0hAAD,1BHK,4,684,12800.0,Semi-furnished,Reserved
+P19-402,a06g800000CMk0hAAD,2BHK,4,1101,25000.0,Fully furnished,Vacant
+P20-101,a06g800000CMk0lAAD,4BHK,1,2579,75700.0,Unfurnished,Occupied
+P20-102,a06g800000CMk0lAAD,1BHK,1,803,17100.0,Fully furnished,Occupied
+P20-201,a06g800000CMk0lAAD,2BHK,2,957,27400.0,Semi-furnished,Occupied
+P20-202,a06g800000CMk0lAAD,3BHK,2,1744,40500.0,Fully furnished,Vacant
+P20-301,a06g800000CMk0lAAD,Studio,3,475,11800.0,Unfurnished,Vacant
+P20-302,a06g800000CMk0lAAD,4BHK,3,2734,70000.0,Fully furnished,Occupied
+P20-401,a06g800000CMk0lAAD,1BHK,4,632,15800.0,Fully furnished,Vacant
+P20-402,a06g800000CMk0lAAD,2BHK,4,1104,28200.0,Fully furnished,Occupied
+P21-101,a06g800000CMk0XAAT,Shop,1,269,40900.0,Semi-furnished,Under Repair
+P21-102,a06g800000CMk0XAAT,Office,1,1761,104500.0,Fully furnished,Occupied
+P21-201,a06g800000CMk0XAAT,Shop,2,593,44300.0,Fully furnished,Vacant
+P21-202,a06g800000CMk0XAAT,Office,2,1432,116400.0,Semi-furnished,Vacant
+P21-301,a06g800000CMk0XAAT,Shop,3,565,48500.0,Semi-furnished,Reserved
+P21-302,a06g800000CMk0XAAT,Office,3,2317,109100.0,Unfurnished,Occupied
+P21-401,a06g800000CMk0XAAT,Shop,4,435,49800.0,Unfurnished,Under Repair
+P21-402,a06g800000CMk0XAAT,Office,4,2269,111600.0,Unfurnished,Occupied
+P22-101,a06g800000CMk0dAAD,Office,1,1300,51200.0,Semi-furnished,Occupied
+P22-102,a06g800000CMk0dAAD,Shop,1,577,20000.0,Fully furnished,Under Repair
+P22-201,a06g800000CMk0dAAD,Office,2,2166,49300.0,Unfurnished,Under Repair
+P22-202,a06g800000CMk0dAAD,Shop,2,355,23000.0,Unfurnished,Vacant
+P22-301,a06g800000CMk0dAAD,Office,3,1684,56100.0,Unfurnished,Occupied
+P22-302,a06g800000CMk0dAAD,Shop,3,555,19700.0,Unfurnished,Occupied
+P22-401,a06g800000CMk0dAAD,Office,4,1332,61900.0,Fully furnished,Occupied
+P22-402,a06g800000CMk0dAAD,Shop,4,588,19800.0,Unfurnished,Occupied
+P23-101,a06g800000CMk0iAAD,Shop,1,371,36400.0,Fully furnished,Occupied
+P23-102,a06g800000CMk0iAAD,Office,1,1014,89200.0,Unfurnished,Vacant
+P23-201,a06g800000CMk0iAAD,1BHK,2,632,13000.0,Semi-furnished,Occupied
+P23-202,a06g800000CMk0iAAD,2BHK,2,1253,20800.0,Unfurnished,Occupied
+P23-301,a06g800000CMk0iAAD,Shop,3,564,35100.0,Unfurnished,Vacant
+P23-302,a06g800000CMk0iAAD,Office,3,2935,106500.0,Semi-furnished,Occupied
+P23-401,a06g800000CMk0iAAD,1BHK,4,631,14400.0,Semi-furnished,Vacant
+P23-402,a06g800000CMk0iAAD,2BHK,4,1005,21100.0,Semi-furnished,Vacant
+P24-101,a06g800000CMk17AAD,Studio,1,400,5500.0,Semi-furnished,Occupied
+P24-102,a06g800000CMk17AAD,4BHK,1,2381,30200.0,Fully furnished,Occupied
+P24-201,a06g800000CMk17AAD,1BHK,2,766,7500.0,Semi-furnished,Under Repair
+P24-202,a06g800000CMk17AAD,2BHK,2,1182,12400.0,Fully furnished,Occupied
+P24-301,a06g800000CMk17AAD,3BHK,3,1759,17800.0,Unfurnished,Vacant
+P24-302,a06g800000CMk17AAD,Studio,3,435,5700.0,Semi-furnished,Occupied
+P24-401,a06g800000CMk17AAD,4BHK,4,2447,31600.0,Semi-furnished,Occupied
+P24-402,a06g800000CMk17AAD,1BHK,4,760,7800.0,Semi-furnished,Occupied
+P25-101,a06g800000CMk0ZAAT,Shop,1,328,35400.0,Fully furnished,Reserved
+P25-102,a06g800000CMk0ZAAT,Office,1,1149,86600.0,Unfurnished,Occupied
+P25-201,a06g800000CMk0ZAAT,Shop,2,440,39900.0,Unfurnished,Occupied
+P25-202,a06g800000CMk0ZAAT,Office,2,2150,98900.0,Fully furnished,Occupied
+P25-301,a06g800000CMk0ZAAT,Shop,3,590,36300.0,Semi-furnished,Vacant
+P25-302,a06g800000CMk0ZAAT,Office,3,1978,102100.0,Fully furnished,Occupied
+P25-401,a06g800000CMk0ZAAT,Shop,4,509,34000.0,Unfurnished,Occupied
+P25-402,a06g800000CMk0ZAAT,Office,4,1243,96400.0,Semi-furnished,Vacant
+P26-101,a06g800000CMk19AAD,1BHK,1,742,12500.0,Fully furnished,Occupied
+P26-102,a06g800000CMk19AAD,2BHK,1,1237,21200.0,Fully furnished,Occupied
+P26-201,a06g800000CMk19AAD,3BHK,2,1413,35600.0,Fully furnished,Reserved
+P26-202,a06g800000CMk19AAD,Studio,2,448,10500.0,Unfurnished,Occupied
+P26-301,a06g800000CMk19AAD,4BHK,3,2416,62100.0,Semi-furnished,Occupied
+P26-302,a06g800000CMk19AAD,1BHK,3,673,11900.0,Fully furnished,Vacant
+P26-401,a06g800000CMk19AAD,2BHK,4,1274,19300.0,Unfurnished,Occupied
+P26-402,a06g800000CMk19AAD,3BHK,4,1592,34700.0,Semi-furnished,Occupied
+P27-101,a06g800000CMk0fAAD,2BHK,1,1109,20700.0,Fully furnished,Occupied
+P27-102,a06g800000CMk0fAAD,3BHK,1,1705,40000.0,Unfurnished,Vacant
+P27-201,a06g800000CMk0fAAD,Studio,2,392,9300.0,Fully furnished,Occupied
+P27-202,a06g800000CMk0fAAD,4BHK,2,2534,61200.0,Semi-furnished,Occupied
+P27-301,a06g800000CMk0fAAD,1BHK,3,710,13200.0,Fully furnished,Occupied
+P27-302,a06g800000CMk0fAAD,2BHK,3,1095,22200.0,Fully furnished,Vacant
+P27-401,a06g800000CMk0fAAD,3BHK,4,1741,36000.0,Semi-furnished,Occupied
+P27-402,a06g800000CMk0fAAD,Studio,4,394,9900.0,Unfurnished,Occupied
+P28-101,a06g800000CMk0UAAT,3BHK,1,1792,21800.0,Unfurnished,Vacant
+P28-102,a06g800000CMk0UAAT,Studio,1,410,5300.0,Unfurnished,Occupied
+P28-201,a06g800000CMk0UAAT,4BHK,2,2232,33300.0,Semi-furnished,Occupied
+P28-202,a06g800000CMk0UAAT,1BHK,2,886,6900.0,Fully furnished,Vacant
+P28-301,a06g800000CMk0UAAT,2BHK,3,971,11000.0,Semi-furnished,Occupied
+P28-302,a06g800000CMk0UAAT,3BHK,3,1841,21700.0,Semi-furnished,Occupied
+P28-401,a06g800000CMk0UAAT,Studio,4,486,5600.0,Semi-furnished,Occupied
+P28-402,a06g800000CMk0UAAT,4BHK,4,2432,29900.0,Unfurnished,Vacant
+P29-101,a06g800000CMk0yAAD,1BHK,1,785,15800.0,Unfurnished,Occupied
+P29-102,a06g800000CMk0yAAD,2BHK,1,1173,23200.0,Fully furnished,Occupied
+P29-201,a06g800000CMk0yAAD,Shop,2,408,40200.0,Fully furnished,Occupied
+P29-202,a06g800000CMk0yAAD,Office,2,1488,110600.0,Unfurnished,Occupied
+P29-301,a06g800000CMk0yAAD,1BHK,3,861,13900.0,Unfurnished,Reserved
+P29-302,a06g800000CMk0yAAD,2BHK,3,1280,24700.0,Unfurnished,Occupied
+P29-401,a06g800000CMk0yAAD,Shop,4,351,41000.0,Unfurnished,Occupied
+P29-402,a06g800000CMk0yAAD,Office,4,1108,122600.0,Unfurnished,Under Repair
+P30-101,a06g800000CMk0oAAD,4BHK,1,2575,72700.0,Fully furnished,Vacant
+P30-102,a06g800000CMk0oAAD,1BHK,1,889,15200.0,Fully furnished,Occupied
+P30-201,a06g800000CMk0oAAD,2BHK,2,1271,26400.0,Semi-furnished,Occupied
+P30-202,a06g800000CMk0oAAD,3BHK,2,1626,36700.0,Fully furnished,Occupied
+P30-301,a06g800000CMk0oAAD,Studio,3,394,10900.0,Semi-furnished,Occupied
+P30-302,a06g800000CMk0oAAD,4BHK,3,2562,67200.0,Unfurnished,Occupied
+P30-401,a06g800000CMk0oAAD,1BHK,4,639,16600.0,Fully furnished,Vacant
+P30-402,a06g800000CMk0oAAD,2BHK,4,1264,27800.0,Fully furnished,Occupied
+P31-101,a06g800000CMk13AAD,1BHK,1,883,13400.0,Fully furnished,Vacant
+P31-102,a06g800000CMk13AAD,2BHK,1,1242,22300.0,Fully furnished,Occupied
+P31-201,a06g800000CMk13AAD,3BHK,2,1656,37000.0,Unfurnished,Under Repair
+P31-202,a06g800000CMk13AAD,Studio,2,467,10000.0,Fully furnished,Occupied
+P31-301,a06g800000CMk13AAD,4BHK,3,2140,64200.0,Unfurnished,Vacant
+P31-302,a06g800000CMk13AAD,1BHK,3,868,15200.0,Fully furnished,Occupied
+P31-401,a06g800000CMk13AAD,2BHK,4,1094,21800.0,Semi-furnished,Occupied
+P31-402,a06g800000CMk13AAD,3BHK,4,1706,34700.0,Unfurnished,Vacant
+P32-101,a06g800000CMk0vAAD,Office,1,1069,119500.0,Semi-furnished,Occupied
+P32-102,a06g800000CMk0vAAD,Shop,1,395,46800.0,Semi-furnished,Vacant
+P32-201,a06g800000CMk0vAAD,Office,2,1415,119700.0,Semi-furnished,Occupied
+P32-202,a06g800000CMk0vAAD,Shop,2,429,46600.0,Semi-furnished,Under Repair
+P32-301,a06g800000CMk0vAAD,Office,3,2405,120900.0,Unfurnished,Occupied
+P32-302,a06g800000CMk0vAAD,Shop,3,408,49600.0,Fully furnished,Occupied
+P32-401,a06g800000CMk0vAAD,Office,4,1323,123500.0,Fully furnished,Vacant
+P32-402,a06g800000CMk0vAAD,Shop,4,600,49700.0,Fully furnished,Occupied
+P33-101,a06g800000CMk0xAAD,Shop,1,510,29900.0,Semi-furnished,Occupied
+P33-102,a06g800000CMk0xAAD,Office,1,1677,70400.0,Semi-furnished,Reserved
+P33-201,a06g800000CMk0xAAD,Shop,2,365,28600.0,Unfurnished,Occupied
+P33-202,a06g800000CMk0xAAD,Office,2,1214,70100.0,Fully furnished,Vacant
+P33-301,a06g800000CMk0xAAD,Shop,3,519,31000.0,Unfurnished,Vacant
+P33-302,a06g800000CMk0xAAD,Office,3,1336,80600.0,Fully furnished,Occupied
+P33-401,a06g800000CMk0xAAD,Shop,4,569,26300.0,Unfurnished,Vacant
+P33-402,a06g800000CMk0xAAD,Office,4,2292,65600.0,Fully furnished,Vacant
+P34-101,a06g800000CMk12AAD,Studio,1,452,12900.0,Fully furnished,Vacant
+P34-102,a06g800000CMk12AAD,4BHK,1,2344,65900.0,Semi-furnished,Under Repair
+P34-201,a06g800000CMk12AAD,1BHK,2,699,16400.0,Semi-furnished,Vacant
+P34-202,a06g800000CMk12AAD,2BHK,2,1175,26100.0,Semi-furnished,Vacant
+P34-301,a06g800000CMk12AAD,3BHK,3,1657,43800.0,Fully furnished,Occupied
+P34-302,a06g800000CMk12AAD,Studio,3,431,10600.0,Fully furnished,Occupied
+P34-401,a06g800000CMk12AAD,4BHK,4,2756,66200.0,Semi-furnished,Vacant
+P34-402,a06g800000CMk12AAD,1BHK,4,652,15600.0,Fully furnished,Vacant
+P35-101,a06g800000CMk0gAAD,4BHK,1,2391,64300.0,Unfurnished,Vacant
+P35-102,a06g800000CMk0gAAD,1BHK,1,862,12200.0,Unfurnished,Vacant
+P35-201,a06g800000CMk0gAAD,2BHK,2,1063,19400.0,Semi-furnished,Vacant
+P35-202,a06g800000CMk0gAAD,3BHK,2,1612,38100.0,Unfurnished,Occupied
+P35-301,a06g800000CMk0gAAD,Studio,3,478,9400.0,Unfurnished,Occupied
+P35-302,a06g800000CMk0gAAD,4BHK,3,2201,52400.0,Fully furnished,Occupied
+P35-401,a06g800000CMk0gAAD,1BHK,4,670,13800.0,Unfurnished,Occupied
+P35-402,a06g800000CMk0gAAD,2BHK,4,1021,23300.0,Fully furnished,Occupied
+P36-101,a06g800000CMk0uAAD,1BHK,1,640,13300.0,Unfurnished,Occupied
+P36-102,a06g800000CMk0uAAD,2BHK,1,1230,23300.0,Fully furnished,Occupied
+P36-201,a06g800000CMk0uAAD,3BHK,2,1797,33800.0,Semi-furnished,Occupied
+P36-202,a06g800000CMk0uAAD,Studio,2,441,8800.0,Semi-furnished,Occupied
+P36-301,a06g800000CMk0uAAD,4BHK,3,2164,61000.0,Unfurnished,Vacant
+P36-302,a06g800000CMk0uAAD,1BHK,3,874,12900.0,Unfurnished,Occupied
+P36-401,a06g800000CMk0uAAD,2BHK,4,1023,21900.0,Semi-furnished,Occupied
+P36-402,a06g800000CMk0uAAD,3BHK,4,1523,35400.0,Fully furnished,Occupied
+P37-101,a06g800000CMk0jAAD,2BHK,1,993,26700.0,Fully furnished,Under Repair
+P37-102,a06g800000CMk0jAAD,3BHK,1,1669,36700.0,Fully furnished,Occupied
+P37-201,a06g800000CMk0jAAD,Studio,2,385,12900.0,Semi-furnished,Vacant
+P37-202,a06g800000CMk0jAAD,4BHK,2,2496,62600.0,Semi-furnished,Occupied
+P37-301,a06g800000CMk0jAAD,1BHK,3,634,13600.0,Semi-furnished,Occupied
+P37-302,a06g800000CMk0jAAD,2BHK,3,1003,26600.0,Fully furnished,Vacant
+P37-401,a06g800000CMk0jAAD,3BHK,4,1422,39300.0,Semi-furnished,Occupied
+P37-402,a06g800000CMk0jAAD,Studio,4,424,12400.0,Fully furnished,Occupied
+P38-101,a06g800000CMk11AAD,3BHK,1,1723,36100.0,Unfurnished,Vacant
+P38-102,a06g800000CMk11AAD,Studio,1,497,8700.0,Unfurnished,Occupied
+P38-201,a06g800000CMk11AAD,4BHK,2,2304,52600.0,Unfurnished,Occupied
+P38-202,a06g800000CMk11AAD,1BHK,2,803,12300.0,Fully furnished,Occupied
+P38-301,a06g800000CMk11AAD,2BHK,3,1281,19100.0,Unfurnished,Occupied
+P38-302,a06g800000CMk11AAD,3BHK,3,1424,37500.0,Fully furnished,Occupied
+P38-401,a06g800000CMk11AAD,Studio,4,474,8800.0,Semi-furnished,Vacant
+P38-402,a06g800000CMk11AAD,4BHK,4,2495,62700.0,Semi-furnished,Under Repair
+P39-101,a06g800000CMk0kAAD,Shop,1,504,28700.0,Semi-furnished,Reserved
+P39-102,a06g800000CMk0kAAD,Office,1,1138,74100.0,Fully furnished,Occupied
+P39-201,a06g800000CMk0kAAD,1BHK,2,692,9700.0,Fully furnished,Occupied
+P39-202,a06g800000CMk0kAAD,2BHK,2,1117,14800.0,Fully furnished,Occupied
+P39-301,a06g800000CMk0kAAD,Shop,3,468,28300.0,Unfurnished,Vacant
+P39-302,a06g800000CMk0kAAD,Office,3,973,71100.0,Fully furnished,Vacant
+P39-401,a06g800000CMk0kAAD,1BHK,4,822,9500.0,Semi-furnished,Occupied
+P39-402,a06g800000CMk0kAAD,2BHK,4,979,17600.0,Unfurnished,Vacant
+P40-101,a06g800000CMk0TAAT,Office,1,2901,67600.0,Fully furnished,Vacant
+P40-102,a06g800000CMk0TAAT,1BHK,1,673,10200.0,Fully furnished,Vacant
+P40-201,a06g800000CMk0TAAT,2BHK,2,1014,15100.0,Unfurnished,Occupied
+P40-202,a06g800000CMk0TAAT,Shop,2,435,27900.0,Semi-furnished,Reserved
+P40-301,a06g800000CMk0TAAT,Office,3,1428,61300.0,Fully furnished,Occupied
+P40-302,a06g800000CMk0TAAT,1BHK,3,827,8900.0,Unfurnished,Occupied
+P40-401,a06g800000CMk0TAAT,2BHK,4,1153,15500.0,Semi-furnished,Occupied
+P40-402,a06g800000CMk0TAAT,Shop,4,308,25300.0,Unfurnished,Vacant
+P41-101,a06g800000CMk16AAD,1BHK,1,798,13500.0,Fully furnished,Occupied
+P41-102,a06g800000CMk16AAD,2BHK,1,1178,24100.0,Unfurnished,Under Repair
+P41-201,a06g800000CMk16AAD,3BHK,2,1869,34200.0,Semi-furnished,Occupied
+P41-202,a06g800000CMk16AAD,Studio,2,398,9200.0,Semi-furnished,Occupied
+P41-301,a06g800000CMk16AAD,4BHK,3,2189,65200.0,Fully furnished,Under Repair
+P41-302,a06g800000CMk16AAD,1BHK,3,777,15100.0,Fully furnished,Occupied
+P41-401,a06g800000CMk16AAD,2BHK,4,1103,22800.0,Unfurnished,Vacant
+P41-402,a06g800000CMk16AAD,3BHK,4,1726,39800.0,Unfurnished,Vacant
+P42-101,a06g800000CMk0rAAD,2BHK,1,1012,16400.0,Unfurnished,Vacant
+P42-102,a06g800000CMk0rAAD,3BHK,1,1652,24600.0,Unfurnished,Occupied
+P42-201,a06g800000CMk0rAAD,Studio,2,499,7500.0,Fully furnished,Occupied
+P42-202,a06g800000CMk0rAAD,4BHK,2,2167,49300.0,Semi-furnished,Occupied
+P42-301,a06g800000CMk0rAAD,1BHK,3,845,10400.0,Fully furnished,Occupied
+P42-302,a06g800000CMk0rAAD,2BHK,3,1244,16000.0,Unfurnished,Occupied
+P42-401,a06g800000CMk0rAAD,3BHK,4,1437,25100.0,Semi-furnished,Occupied
+P42-402,a06g800000CMk0rAAD,Studio,4,412,7400.0,Fully furnished,Occupied
+P43-101,a06g800000CMk0VAAT,Shop,1,316,34700.0,Semi-furnished,Occupied
+P43-102,a06g800000CMk0VAAT,Office,1,1308,105600.0,Fully furnished,Occupied
+P43-201,a06g800000CMk0VAAT,Shop,2,415,34600.0,Fully furnished,Occupied
+P43-202,a06g800000CMk0VAAT,Office,2,2925,107400.0,Semi-furnished,Vacant
+P43-301,a06g800000CMk0VAAT,Shop,3,575,35400.0,Fully furnished,Occupied
+P43-302,a06g800000CMk0VAAT,Office,3,2985,99800.0,Unfurnished,Occupied
+P43-401,a06g800000CMk0VAAT,Shop,4,547,34600.0,Unfurnished,Occupied
+P43-402,a06g800000CMk0VAAT,Office,4,2182,99800.0,Fully furnished,Occupied
+P44-101,a06g800000CMk15AAD,Studio,1,400,10500.0,Unfurnished,Reserved
+P44-102,a06g800000CMk15AAD,4BHK,1,2371,63100.0,Fully furnished,Occupied
+P44-201,a06g800000CMk15AAD,1BHK,2,615,13100.0,Semi-furnished,Vacant
+P44-202,a06g800000CMk15AAD,2BHK,2,1278,21800.0,Semi-furnished,Occupied
+P44-301,a06g800000CMk15AAD,3BHK,3,1750,37000.0,Semi-furnished,Occupied
+P44-302,a06g800000CMk15AAD,Studio,3,395,8700.0,Unfurnished,Occupied
+P44-401,a06g800000CMk15AAD,4BHK,4,2308,59000.0,Semi-furnished,Occupied
+P44-402,a06g800000CMk15AAD,1BHK,4,763,12300.0,Fully furnished,Under Repair
+P45-101,a06g800000CMk0cAAD,4BHK,1,2508,67800.0,Unfurnished,Vacant
+P45-102,a06g800000CMk0cAAD,1BHK,1,654,15400.0,Semi-furnished,Occupied
+P45-201,a06g800000CMk0cAAD,2BHK,2,1180,23300.0,Unfurnished,Occupied
+P45-202,a06g800000CMk0cAAD,3BHK,2,1884,36500.0,Semi-furnished,Vacant
+P45-301,a06g800000CMk0cAAD,Studio,3,420,11300.0,Semi-furnished,Reserved
+P45-302,a06g800000CMk0cAAD,4BHK,3,2294,74300.0,Unfurnished,Occupied
+P45-401,a06g800000CMk0cAAD,1BHK,4,855,15400.0,Semi-furnished,Occupied
+P45-402,a06g800000CMk0cAAD,2BHK,4,1151,23100.0,Fully furnished,Occupied

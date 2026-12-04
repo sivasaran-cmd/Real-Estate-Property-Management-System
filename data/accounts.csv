@@ -1,0 +1,21 @@
+Name,RecordTypeId,Phone,Owner_Bank_Account__c,Service_Category__c,Service_City__c,Vendor_Rating__c,Active_Vendor__c
+Sri Lakshmi Estates,012g8000006BIW1AAO,+91 98400 01000,XXXX-XXXX-4100,,,,
+Coromandel Realty,012g8000006BIW1AAO,+91 98400 01001,XXXX-XXXX-4101,,,,
+Deccan Homes Trust,012g8000006BIW1AAO,+91 98400 01002,XXXX-XXXX-4102,,,,
+Kaveri Properties,012g8000006BIW1AAO,+91 98400 01003,XXXX-XXXX-4103,,,,
+Nilgiri Holdings,012g8000006BIW1AAO,+91 98400 01004,XXXX-XXXX-4104,,,,
+Charminar Estates,012g8000006BIW1AAO,+91 98400 01005,XXXX-XXXX-4105,,,,
+Malabar Living,012g8000006BIW1AAO,+91 98400 01006,XXXX-XXXX-4106,,,,
+Brindavan Realtors,012g8000006BIW1AAO,+91 98400 01007,XXXX-XXXX-4107,,,,
+Chennai Plumbing Services,012g8000006BIW2AAO,+91 99000 02000,,Plumbing,Chennai,3,true
+Coimbatore Electrical Services,012g8000006BIW2AAO,+91 99000 02001,,Electrical,Coimbatore,3,true
+Bengaluru Carpentry Services,012g8000006BIW2AAO,+91 99000 02002,,Carpentry,Bengaluru,4,true
+Mysuru Painting Services,012g8000006BIW2AAO,+91 99000 02003,,Painting,Mysuru,3.5,true
+Hyderabad Appliance Services,012g8000006BIW2AAO,+91 99000 02004,,Appliance,Hyderabad,3.5,true
+Warangal Pest Control Services,012g8000006BIW2AAO,+91 99000 02005,,Pest Control,Warangal,3.5,true
+Chennai Plumbing Services,012g8000006BIW2AAO,+91 99000 02006,,Plumbing,Chennai,3,true
+Coimbatore Electrical Services,012g8000006BIW2AAO,+91 99000 02007,,Electrical,Coimbatore,5,true
+Bengaluru Carpentry Services,012g8000006BIW2AAO,+91 99000 02008,,Carpentry,Bengaluru,3,true
+Mysuru Painting Services,012g8000006BIW2AAO,+91 99000 02009,,Painting,Mysuru,5,true
+Hyderabad Appliance Services,012g8000006BIW2AAO,+91 99000 02010,,Appliance,Hyderabad,4.5,true
+Warangal Pest Control Services,012g8000006BIW2AAO,+91 99000 02011,,Pest Control,Warangal,3,true

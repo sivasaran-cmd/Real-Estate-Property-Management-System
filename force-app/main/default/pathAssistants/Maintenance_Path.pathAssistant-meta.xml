@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Maintenance_Request__c</entityName>
+    <fieldName>Status__c</fieldName>
+    <masterLabel>Maintenance Path</masterLabel>
+    <pathAssistantSteps>
+        <fieldNames>Category__c</fieldNames>
+        <fieldNames>Priority__c</fieldNames>
+        <fieldNames>Description__c</fieldNames>
+        <info>&lt;p&gt;Check category and priority. The request sits in the Maintenance Queue.&lt;/p&gt;</info>
+        <picklistValueName>New</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Vendor__c</fieldNames>
+        <fieldNames>Due_Date__c</fieldNames>
+        <info>&lt;p&gt;Pick an active vendor from the same city.&lt;/p&gt;</info>
+        <picklistValueName>Assigned</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Estimated_Cost__c</fieldNames>
+        <info>&lt;p&gt;Vendor is on site. Costs above Rs 25,000 need approval.&lt;/p&gt;</info>
+        <picklistValueName>In Progress</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Estimated_Cost__c</fieldNames>
+        <info>&lt;p&gt;Waiting for the Property Manager to approve the cost.&lt;/p&gt;</info>
+        <picklistValueName>Pending Approval</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;Cost approved. Vendor can finish the work.&lt;/p&gt;</info>
+        <picklistValueName>Approved</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;Cost rejected. Get a new quote or close the request.&lt;/p&gt;</info>
+        <picklistValueName>Rejected</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Actual_Cost__c</fieldNames>
+        <fieldNames>Closed_Date__c</fieldNames>
+        <info>&lt;p&gt;Enter the actual cost and closing date.&lt;/p&gt;</info>
+        <picklistValueName>Closed</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>__MASTER__</recordTypeName>
+</PathAssistant>
