@@ -7,6 +7,10 @@ public with sharing class RentInvoiceScheduler implements Schedulable {
     }
 
     public static Id scheduleMonthly() {
-        return System.schedule('Nestora Monthly Rent Invoices', CRON, new RentInvoiceScheduler());
+        return scheduleMonthly('Nestora Monthly Rent Invoices');
+    }
+
+    public static Id scheduleMonthly(String jobName) {
+        return System.schedule(jobName, CRON, new RentInvoiceScheduler());
     }
 }

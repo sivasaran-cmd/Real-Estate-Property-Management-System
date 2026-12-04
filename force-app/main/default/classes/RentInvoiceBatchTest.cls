@@ -15,7 +15,7 @@ private class RentInvoiceBatchTest {
     @IsTest
     static void schedulerRegistersMonthlyJob() {
         Test.startTest();
-        Id jobId = RentInvoiceScheduler.scheduleMonthly();
+        Id jobId = RentInvoiceScheduler.scheduleMonthly('Test Rent Invoices ' + Crypto.getRandomInteger()); // the real job may already exist in the org
         new RentInvoiceScheduler().execute(null);
         Test.stopTest();
 
