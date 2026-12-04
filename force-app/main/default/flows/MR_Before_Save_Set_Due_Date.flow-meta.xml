@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>62.0</apiVersion>
+    <assignments>
+        <name>Set_Due_Date</name>
+        <label>Set Due Date</label>
+        <locationX>176</locationX>
+        <locationY>287</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Due_Date__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>DueDateFromPriority</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <description>Sets Due Date from Priority (High 1 day, Medium 3, Low 7) on create and when Priority changes. Before-save: it only changes fields on the same record.</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>DueDateFromPriority</name>
+        <dataType>Date</dataType>
+        <expression>TODAY() + CASE(TEXT({!$Record.Priority__c}), &apos;High&apos;, 1, &apos;Medium&apos;, 3, 7)</expression>
+    </formulas>
+    <interviewLabel>MR Before Save Set Due Date {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>MR Before Save: Set Due Date</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Set_Due_Date</targetReference>
+        </connector>
+        <filterFormula>OR(ISNEW(), ISCHANGED({!$Record.Priority__c}))</filterFormula>
+        <object>Maintenance_Request__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

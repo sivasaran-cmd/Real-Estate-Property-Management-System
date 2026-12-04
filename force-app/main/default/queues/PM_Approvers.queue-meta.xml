@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <name>Property Manager Approvers</name>
+    <queueMembers>
+        <roles>
+            <role>Property_Manager_Chennai</role>
+            <role>Property_Manager_Bengaluru</role>
+            <role>Property_Manager_Hyderabad</role>
+        </roles>
+    </queueMembers>
+    <queueSobject>
+        <sobjectType>Lease__c</sobjectType>
+    </queueSobject>
+    <queueSobject>
+        <sobjectType>Maintenance_Request__c</sobjectType>
+    </queueSobject>
+</Queue>
