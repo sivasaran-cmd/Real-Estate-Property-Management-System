@@ -8,6 +8,14 @@
     <custom>true</custom>
     <description>Login and app access only; object access comes from permission sets.</description>
     <layoutAssignments>
+        <layout>Account-Owner Layout</layout>
+        <recordType>Account.Owner</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Account-Vendor Layout</layout>
+        <recordType>Account.Vendor</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
         <layout>Maintenance_Request__c-Maintenance Request Layout</layout>
     </layoutAssignments>
     <recordTypeVisibilities>

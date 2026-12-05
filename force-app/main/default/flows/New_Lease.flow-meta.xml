@@ -188,6 +188,12 @@
             <targetReference>Error_Screen</targetReference>
         </faultConnector>
         <inputAssignments>
+            <field>AccountId</field>
+            <value>
+                <elementReference>Get_Tenant_Account.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
             <field>Contact_Type__c</field>
             <value>
                 <stringValue>Tenant</stringValue>
@@ -221,13 +227,37 @@
         <storeOutputAutomatically>true</storeOutputAutomatically>
     </recordCreates>
     <recordLookups>
+        <name>Get_Tenant_Account</name>
+        <label>Get Tenant Account</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Tenant_Screen</targetReference>
+        </connector>
+        <faultConnector>
+            <targetReference>Error_Screen</targetReference>
+        </faultConnector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Name</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Nestora Tenants</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Account</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
         <name>Get_Unit</name>
         <label>Get Unit</label>
         <locationX>0</locationX>
         <locationY>0</locationY>
         <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
         <connector>
-            <targetReference>Tenant_Screen</targetReference>
+            <targetReference>Get_Tenant_Account</targetReference>
         </connector>
         <faultConnector>
             <targetReference>Error_Screen</targetReference>

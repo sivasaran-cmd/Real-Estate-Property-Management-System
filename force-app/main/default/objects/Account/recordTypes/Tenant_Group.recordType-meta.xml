@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tenant_Group</fullName>
+    <active>true</active>
+    <description>Holds tenant contacts so they are shared with leasing staff (Account is Private and Contact is controlled by its account).</description>
+    <label>Tenant Group</label>
+</RecordType>
