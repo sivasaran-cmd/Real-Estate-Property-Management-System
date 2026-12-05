@@ -3,6 +3,16 @@
     <description>Maintenance coordinators: requests and vendors.</description>
     <fieldPermissions>
         <editable>false</editable>
+        <field>Maintenance_Request__c.City__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>false</editable>
+        <field>Unit__c.Is_Occupied__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>false</editable>
         <field>Property__c.City__c</field>
         <readable>true</readable>
     </fieldPermissions>

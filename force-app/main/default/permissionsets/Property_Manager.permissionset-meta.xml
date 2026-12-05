@@ -14,6 +14,21 @@
     </flowAccesses>
     <description>Property managers: run their city's buildings and approve requests.</description>
     <fieldPermissions>
+        <editable>false</editable>
+        <field>Maintenance_Request__c.City__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>false</editable>
+        <field>Unit__c.Is_Occupied__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>false</editable>
+        <field>Lease__c.City__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
         <editable>true</editable>
         <field>Property__c.City__c</field>
         <readable>true</readable>

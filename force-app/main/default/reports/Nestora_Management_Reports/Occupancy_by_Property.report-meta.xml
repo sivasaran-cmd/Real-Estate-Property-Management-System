@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <aggregates>
+        <calculatedFormula>Unit__c.Is_Occupied__c:SUM / RowCount * 100</calculatedFormula>
+        <datatype>number</datatype>
+        <developerName>FORMULA1</developerName>
+        <isActive>true</isActive>
+        <isCrossBlock>false</isCrossBlock>
+        <masterLabel>Occupancy %</masterLabel>
+        <scale>1</scale>
+    </aggregates>
+    <buckets>
+        <bucketType>number</bucketType>
+        <developerName>BucketField_RentBand</developerName>
+        <masterLabel>Rent Band</masterLabel>
+        <nullTreatment>z</nullTreatment>
+        <sourceColumnName>Property__c.Units__r$Monthly_Rent__c</sourceColumnName>
+        <useOther>false</useOther>
+        <values>
+            <sourceValues>
+                <to>15000</to>
+            </sourceValues>
+            <value>Below Rs 15,000</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>15000</from>
+                <to>40000</to>
+            </sourceValues>
+            <value>Rs 15,000 to 40,000</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>40000</from>
+            </sourceValues>
+            <value>Above Rs 40,000</value>
+        </values>
+    </buckets>
+    <columns>
+        <field>Property__c.Units__r$Unit_Code__c</field>
+    </columns>
+    <columns>
+        <field>Property__c.Units__r$Status__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>Property__c.Units__r$Monthly_Rent__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>Property__c.Units__r$Is_Occupied__c</field>
+    </columns>
+    <columns>
+        <field>BucketField_RentBand</field>
+    </columns>
+    <description>Which buildings have the most vacant units? Occupancy % = occupied units / all units.</description>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Property__c$City__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Property__c$Name</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Occupancy by Property</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>Properties_with_Units__c</reportType>
+    <scope>organization</scope>
+    <showDetails>false</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+</Report>

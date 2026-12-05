@@ -18,6 +18,21 @@
     </flowAccesses>
     <description>Full access to all Nestora objects and fields. Assign to the System Administrator.</description>
     <fieldPermissions>
+        <editable>false</editable>
+        <field>Maintenance_Request__c.City__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>false</editable>
+        <field>Unit__c.Is_Occupied__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>false</editable>
+        <field>Lease__c.City__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
         <editable>true</editable>
         <field>Rent_Invoice__c.Invoice_Key__c</field>
         <readable>true</readable>

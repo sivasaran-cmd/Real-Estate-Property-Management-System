@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>Maintenance_Request__c$Name</field>
+    </columns>
+    <columns>
+        <field>Maintenance_Request__c$Priority__c</field>
+    </columns>
+    <columns>
+        <field>Maintenance_Request__c$Due_Date__c</field>
+    </columns>
+    <description>All requests that are not Closed or Rejected.</description>
+    <filter>
+        <criteriaItems>
+            <column>Maintenance_Request__c$Status__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>notEqual</operator>
+            <value>Closed,Rejected</value>
+        </criteriaItems>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Maintenance_Request__c$Status__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Open Maintenance Requests</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>Maintenance_Requests_with_Unit_and_Vendor__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+</Report>
