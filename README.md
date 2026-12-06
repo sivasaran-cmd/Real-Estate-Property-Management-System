@@ -4,6 +4,8 @@ A Salesforce CRM for **Nestora Property Services**, a rental company with 45 bui
 
 Built as a Salesforce DX project on a free Developer Edition org (API 62.0).
 
+**Live demo (no login needed):** https://gmailcom05-dev-ed.develop.my.salesforce-sites.com/nestora – a read-only public page served by Salesforce Sites that shows live figures from the org: occupancy by city, vacant units and open maintenance requests. The full app (Leasing Console, flows, approvals, dashboards) is only for signed-in staff.
+
 ![Nestora home page with the executive dashboard](docs/images/home.png)
 
 ## Who uses it
@@ -111,6 +113,7 @@ force-app/main/default/
   triggers/         one trigger per object
   flows/            record-triggered, scheduled and screen flows
   lwc/unitSearch/   Leasing Console component
+  pages/            NestoraShowcase – the public live demo page (Salesforce Sites)
   flexipages/       Home, record and app pages, utility bar
   approvalProcesses/, workflows/   approval processes and their field updates
   permissionsets/, permissionsetgroups/, profiles/, roles/, sharingRules/, restrictionRules/

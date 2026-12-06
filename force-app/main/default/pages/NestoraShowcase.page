@@ -1,0 +1,95 @@
+<apex:page controller="NestoraShowcaseController" showHeader="false" sidebar="false" standardStylesheets="false"
+           applyHtmlTag="false" applyBodyTag="false" docType="html-5.0" cache="false" title="Nestora Property Hub – Live Demo">
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Nestora Property Hub – Live Demo</title>
+    <style>
+        :root { --blue:#0b5cab; --ink:#181818; --quiet:#5c5c5c; --line:#e5e5e5; --bg:#f3f3f3; --card:#fff; --good:#2e844a; --warn:#a96404; --bad:#ba0517; }
+        * { box-sizing: border-box; }
+        body { margin:0; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color:var(--ink); background:var(--bg); }
+        header { background:var(--blue); color:#fff; padding:28px 16px; }
+        .wrap { max-width:1080px; margin:0 auto; padding:0 16px; }
+        header h1 { margin:0 0 6px; font-size:28px; }
+        header p { margin:0; opacity:.9; }
+        .note { font-size:13px; opacity:.85; margin-top:10px; }
+        h2 { font-size:18px; margin:28px 0 12px; }
+        .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-top:20px; }
+        .kpi { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; }
+        .kpi .v { font-size:28px; font-weight:700; }
+        .kpi .l { color:var(--quiet); font-size:13px; margin-top:4px; }
+        table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+        th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); font-size:14px; }
+        th { background:#fafafa; color:var(--quiet); font-weight:600; }
+        td.n, th.n { text-align:right; }
+        .bar { height:8px; background:#eceff3; border-radius:4px; min-width:80px; }
+        .bar span { display:block; height:8px; border-radius:4px; background:var(--blue); }
+        .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:12px; }
+        .unit { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; }
+        .unit .top { display:flex; justify-content:space-between; font-weight:700; }
+        .unit .rent { color:var(--blue); }
+        .unit .p { margin-top:6px; }
+        .unit .d { color:var(--quiet); font-size:13px; margin-top:4px; }
+        .scroll { overflow-x:auto; }
+        footer { color:var(--quiet); font-size:13px; padding:28px 16px 40px; text-align:center; }
+        footer a { color:var(--blue); }
+    </style>
+</head>
+<body>
+<header>
+    <div class="wrap">
+        <h1>Nestora Property Hub</h1>
+        <p>Real Estate Property Management System built on Salesforce – live, read-only demo</p>
+        <div class="note">Figures are read live from the Salesforce Developer Edition org (sample data). Updated {!lastUpdated}.</div>
+    </div>
+</header>
+
+<main class="wrap">
+    <div class="kpis">
+        <div class="kpi"><div class="v">{!totalProperties}</div><div class="l">Properties</div></div>
+        <div class="kpi"><div class="v">{!totalUnits}</div><div class="l">Units</div></div>
+        <div class="kpi"><div class="v">{!occupancyPct}%</div><div class="l">Occupancy ({!occupiedUnits} occupied)</div></div>
+        <div class="kpi"><div class="v">{!vacantUnits}</div><div class="l">Vacant units</div></div>
+        <div class="kpi"><div class="v">{!activeLeases}</div><div class="l">Active leases</div></div>
+        <div class="kpi"><div class="v">{!openRequests}</div><div class="l">Open maintenance requests</div></div>
+    </div>
+
+    <h2>Occupancy by city</h2>
+    <div class="scroll">
+    <table>
+        <thead><tr><th>City</th><th class="n">Properties</th><th class="n">Units</th><th class="n">Occupied</th><th class="n">Occupancy</th><th></th></tr></thead>
+        <tbody>
+        <apex:repeat value="{!cities}" var="c">
+            <tr>
+                <td>{!c.city}</td>
+                <td class="n">{!c.properties}</td>
+                <td class="n">{!c.units}</td>
+                <td class="n">{!c.occupied}</td>
+                <td class="n">{!c.occupancyPct}%</td>
+                <td><div class="bar"><span style="width:{!c.occupancyPct}%"></span></div></td>
+            </tr>
+        </apex:repeat>
+        </tbody>
+    </table>
+    </div>
+
+    <h2>Cheapest vacant units right now</h2>
+    <div class="grid">
+        <apex:repeat value="{!vacant}" var="u">
+            <div class="unit">
+                <div class="top"><span>{!u.Unit_Code__c}</span><span class="rent">Rs <apex:outputText value="{0, number, ###,###}"><apex:param value="{!u.Monthly_Rent__c}"/></apex:outputText></span></div>
+                <div class="p">{!u.Property__r.Name}</div>
+                <div class="d">{!u.Property__r.City__c} · {!u.Unit_Type__c} · <apex:outputText value="{0, number, ###}"><apex:param value="{!u.Area_Sq_Ft__c}"/></apex:outputText> sq ft · {!u.Furnishing__c}</div>
+            </div>
+        </apex:repeat>
+    </div>
+</main>
+
+<footer>
+    Inside the org, staff use the full app: Leasing Console (LWC), New Lease flow, approvals, Apex invoicing and dashboards.<br/>
+    Source code: <a href="https://github.com/sivasaran-cmd/Real-Estate-Property-Management-System">github.com/sivasaran-cmd/Real-Estate-Property-Management-System</a>
+</footer>
+</body>
+</html>
+</apex:page>
